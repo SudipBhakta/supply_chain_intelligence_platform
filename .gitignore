@@ -1,0 +1,111 @@
+# ==========================================
+# Environment & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==========================================
+# Python / FastAPI & ML Libraries
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+conda/
+
+# Build, packaging & distribution
+build/
+dist/
+wheels/
+pip-wheel-metadata/
+
+# Testing, linting, typing & profiling
+.pytest_cache/
+.coverage
+coverage.xml
+*.cover
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+*.prof
+*.lprof
+
+# Celery / RQ / task worker artifacts
+celerybeat-schedule
+celerybeat.pid
+
+# ==========================================
+# PostgreSQL, Redis & Local Data Stores
+# ==========================================
+# Local DB / cache data directories & dumps
+pgdata/
+postgres_data/
+redis_data/
+*.sql
+*.dump
+*.backup
+dump.rdb
+appendonlydir/
+*.aof
+
+# Fallback / embedded DBs (if used in tests)
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.duckdb.wal
+
+# ==========================================
+# Supply Chain Uploads & Generated Exports
+# ==========================================
+uploads/
+tmp/
+exports/
+reports/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# ==========================================
+# React (Vite / Next.js) & Node.js
+# ==========================================
+node_modules/
+.next/
+out/
+.vite/
+.turbo/
+.cache/
+.parcel-cache/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+
+# ==========================================
+# Docker, Logs, OS & IDE
+# ==========================================
+docker-compose.override.yml
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
